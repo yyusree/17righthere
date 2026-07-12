@@ -1,0 +1,122 @@
+/* Tetapan Asas & Latar Belakang Gradient */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #ffcad4, #b5c7f7); /* Latar belakang gradient pastel */
+    min-height: 100vh;
+    padding: 40px 10%;
+    color: #000;
+}
+
+/* Butang Kembali (Back Button) */
+.back-btn {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease;
+}
+
+.back-btn:hover {
+    transform: translateX(-5px);
+}
+
+/* Kontainer Utama */
+.members-container {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Gaya Tajuk "MEMBERS" */
+.page-title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 60px;
+}
+
+/* Susunan Grid 2 Kolum untuk Ahli */
+.members-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1);
+    column-gap: 80px; /* Jarak antara kolum kiri dan kanan */
+    row-gap: 40px;    /* Jarak antara baris */
+    width: 100%;
+}
+
+/* Susunan untuk Dino (Berada di tengah-tengah di bahagian paling bawah) */
+.single-row {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    width: 100%;
+}
+
+/* Kad Ahli (Klik) */
+.member-card {
+    text-decoration: none;
+    color: #000;
+    display: block;
+    width: 100%;
+    max-width: 350px; /* Mengehadkan lebar maksima kad */
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+}
+
+/* Kesan Hover apabila pengguna meletakkan tetikus pada kad ahli */
+.member-card:hover {
+    transform: scale(1.03); /* Kad membesar sedikit secara lembut */
+}
+
+/* Bekas Gambar untuk Potongan Bucu Bulat (Rounded Corners) */
+.img-wrapper {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Memastikan nisbah gambar berbentuk segi empat sama */
+    border-radius: 40px; /* Bucu melengkung yang cantik seperti dalam gambar */
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Kesan bayang lembut */
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Memastikan imej penuh tanpa lari nisbah */
+}
+
+/* Nama Ahli */
+.member-name {
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-top: 15px;
+    letter-spacing: 1px;
+}
+
+/* Responsif untuk skrin mudah alih (Telefon Pintar) */
+@media (max-width: 600px) {
+    .members-grid {
+        grid-template-columns: 1; /* Menjadi 1 kolum sahaja jika skrin terlalu kecil */
+        row-gap: 30px;
+    }
+    
+    body {
+        padding: 20px 5%;
+    }
+    
+    .page-title {
+        font-size: 2.5rem;
+        margin-bottom: 40px;
+    }
+    
+    .single-row {
+        margin-top: 30px;
+    }
+}

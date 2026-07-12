@@ -1,0 +1,159 @@
+/* Tetapan Asas & Latar Belakang Gradient Pastel */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #ffcad4, #b5c7f7);
+    min-height: 100vh;
+    padding: 40px 10%;
+    color: #000;
+}
+
+/* Gaya Butang Kembali */
+.back-btn {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease;
+}
+
+.back-btn:hover {
+    transform: translateX(-5px);
+}
+
+/* Kontainer Utama */
+.awards-container {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* Tajuk Halaman "AWARDS & ACHIEVEMENTS" */
+.page-title {
+    font-size: 3.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* ================= BAHAGIAN PENGENALAN (INTRO) ================= */
+.awards-intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5%;
+    margin-bottom: 60px;
+    width: 100%;
+}
+
+.intro-text {
+    flex: 1.2;
+}
+
+.intro-text p {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.intro-img-wrapper {
+    flex: 1;
+    max-width: 450px;
+    border-radius: 40px; /* Bucu melengkung yang konsisten */
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.intro-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ================= BAHAGIAN GRID KAD PENCAPAIAN ================= */
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1);
+    gap: 40px;
+    width: 100%;
+}
+
+.grid-card {
+    background: rgba(255, 255, 255, 0.2); /* Latar belakang kad separa telus lembut */
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-img-wrapper {
+    width: 100%;
+    aspect-ratio: 1.6 / 1;
+    overflow: hidden;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Kesan zoom sikit pada imej kad apabila di-hover */
+.grid-card:hover .card-img-wrapper img {
+    transform: scale(1.03);
+}
+
+.card-content {
+    padding: 30px;
+    flex-grow: 1;
+}
+
+.card-content h2 {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.card-content p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    text-align: justify;
+    color: #111;
+}
+
+/* ================= KEREASPAKAN RESPONSIVE (MOBILE) ================= */
+@media (max-width: 768px) {
+    body {
+        padding: 20px 5%;
+    }
+
+    .page-title {
+        font-size: 2.2rem;
+        margin-bottom: 35px;
+    }
+
+    .awards-intro {
+        flex-direction: column-reverse; /* Gambar di atas teks jika skrin phone */
+        gap: 25px;
+    }
+
+    .intro-img-wrapper {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .achievements-grid {
+        grid-template-columns: 1; /* Grid bertukar menjadi 1 baris ke bawah */
+        gap: 30px;
+    }
+}

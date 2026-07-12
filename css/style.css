@@ -1,0 +1,83 @@
+/* Tetapan Asas & Warna Latar Belakang (Gradient) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #ffcad4, #b5c7f7); /* Warna gradient merah jambu ke biru pastel */
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Gaya Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+    position: relative;
+    z-index: 10; /* Memastikan navbar sentiasa di lapisan paling atas */
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    margin-left: 30px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* Kesan apabila butang menu diletakkan tetikus (Hover) */
+.nav-links a:hover {
+    color: #555; 
+}
+
+/* Bahagian Kandungan Utama */
+.hero-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 100px);
+    text-align: center;
+}
+
+/* Teks SEVENTEEN Besar di Belakang */
+.bg-text {
+    position: absolute;
+    top: -2%; /* Kedudukan sedikit ke atas */
+    font-size: 10vw; /* Saiz teks mengikut saiz skrin */
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.6); /* Warna putih separa telus */
+    letter-spacing: 5px;
+    z-index: 1; /* Di bawah imej tetapi di atas latar belakang */
+    pointer-events: none; /* Supaya teks tidak mengganggu fungsi klik lain */
+}
+
+/* Kontainer Imej */
+.image-wrapper {
+    position: relative;
+    z-index: 2; /* Di atas teks latar belakang */
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Gaya Gambar Ahli Kumpulan (p1.png) */
+.member-img {
+    max-width: 1500px; /* Mengekalkan saiz gambar yang seimbang */
+    height: auto;
+    object-fit: contain;
+}

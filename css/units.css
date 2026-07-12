@@ -1,0 +1,170 @@
+/* Tetapan Asas & Latar Belakang Gradient Pastel */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #ffcad4, #b5c7f7);
+    min-height: 100vh;
+    padding: 40px 10%;
+    color: #000;
+}
+
+/* Gaya Butang Kembali */
+.back-btn {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease;
+}
+
+.back-btn:hover {
+    transform: translateX(-5px);
+}
+
+/* Kontainer Utama */
+.units-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Tajuk Halaman */
+.page-title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+
+/* Garisan Pemisah Bahagian */
+.section-divider {
+    border: none;
+    height: 2px;
+    background-color: rgba(0, 0, 0, 0.1);
+    margin: 60px 0;
+}
+
+/* ================= GAYA MAIN UNITS ================= */
+.main-unit-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.unit-img-wrapper {
+    width: 100%;
+    max-width: 650px;
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+}
+
+.unit-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.unit-name {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.member-list {
+    list-style: none;
+    text-align: left;
+    display: inline-block;
+    max-width: 600px;
+}
+
+.member-list li {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    position: relative;
+    padding-left: 20px;
+}
+
+/* Simbol dot custom di hadapan senarai nama ahli */
+.member-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    font-size: 1.3rem;
+}
+
+/* ================= GAYA SUB-UNITS ================= */
+.subunit-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5%;
+    margin-bottom: 60px;
+}
+
+.subunit-info {
+    flex: 1.3;
+}
+
+.subunit-name {
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    margin-bottom: 20px;
+}
+
+.subunit-info p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.subunit-img-wrapper {
+    flex: 1;
+    max-width: 350px;
+    aspect-ratio: 1 / 1;
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.subunit-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ================= KEREASPAKAN RESPONSIVE ================= */
+@media (max-width: 768px) {
+    body {
+        padding: 20px 5%;
+    }
+    .page-title {
+        font-size: 2.5rem;
+    }
+    .subunit-row {
+        flex-direction: column-reverse; /* Gambar akan naik atas pada paparan mobile */
+        gap: 25px;
+        text-align: center;
+    }
+    .subunit-info p {
+        text-align: center;
+    }
+    .subunit-img-wrapper {
+        max-width: 280px;
+    }
+}

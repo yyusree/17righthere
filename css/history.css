@@ -1,0 +1,160 @@
+/* Tetapan Asas & Latar Belakang Gradient Pastel */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #ffcad4, #b5c7f7);
+    min-height: 100vh;
+    padding: 40px 10%;
+    color: #000;
+}
+
+/* Gaya Butang Kembali */
+.back-btn {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease;
+}
+
+.back-btn:hover {
+    transform: translateX(-5px);
+}
+
+/* Kontainer Utama */
+.history-container {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+/* Tajuk Halaman "HISTORY" */
+.page-title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* Struktur Blok Setiap Era */
+.history-section {
+    margin-bottom: 60px;
+}
+
+/* Gaya Tajuk Sub-Era Kronologi */
+.timeline-title {
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-transform: none;
+}
+
+/* Gaya Perenggan Teks Cerita */
+.history-text {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+/* ================= SUSUNAN GAMBAR (LAYOUTS) ================= */
+
+/* Kontainer Am Gambar (Bucu bulat ketara) */
+.history-img-wrapper {
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.history-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Layout 1: Dua Gambar Bersebelahan (Pre-debut & 2024) */
+.double-img-row {
+    display: flex;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.double-img-row .history-img-wrapper {
+    flex: 1;
+    aspect-ratio: 1.4 / 1;
+}
+
+/* Layout 2: Gambar Besar Berpusat di Tengah (2015, 2021, 2025) */
+.center-img-row {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.wide-img {
+    width: 100%;
+    max-width: 750px;
+    aspect-ratio: 1.8 / 1;
+}
+
+/* Layout 3: Teks di Tepi dan Gambar di Tepi (2016, 2017) */
+.split-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    margin: 30px 0;
+}
+
+.split-text {
+    flex: 1.4;
+}
+
+.side-img {
+    flex: 1;
+    max-width: 350px;
+    aspect-ratio: 1.2 / 1;
+}
+
+/* ================= KEREASPAKAN RESPONSIVE (MOBILE) ================= */
+@media (max-width: 768px) {
+    body {
+        padding: 20px 5%;
+    }
+
+    .page-title {
+        font-size: 2.5rem;
+    }
+
+    .timeline-title {
+        font-size: 1.3rem;
+    }
+
+    .double-img-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .split-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* Memastikan tajuk sub-era kekal di atas imej jika di skrin mobile */
+    .reverse-mobile {
+        flex-direction: column-reverse;
+    }
+
+    .side-img {
+        max-width: 100%;
+        width: 100%;
+    }
+}

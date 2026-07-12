@@ -1,0 +1,96 @@
+/* Tetapan Asas & Latar Belakang Gradient Pastel */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #ffcad4, #b5c7f7); /* Gradient merah jambu ke biru pastel */
+    min-height: 100vh;
+    padding: 40px 10%;
+    color: #000;
+}
+
+/* Gaya Butang Kembali */
+.back-btn {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 10px;
+    transition: transform 0.2s ease;
+}
+
+.back-btn:hover {
+    transform: translateX(-5px);
+}
+
+/* Kontainer Utama Profil */
+.profile-container {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Gaya Nama Ahli di Atas (S.COUPS, VERNON, dll) */
+.member-title {
+    font-size: 4rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+/* Bekas Gambar Profil (Bucu Bulat) */
+.profile-img-wrapper {
+    width: 100%;
+    max-width: 380px; /* Mengehadkan saiz kebesaran gambar supaya seimbang */
+    aspect-ratio: 1 / 1;
+    border-radius: 50px; /* Lengkungan bucu yang ketara seperti dalam gambar contoh */
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); /* Bayang lembut di bawah gambar */
+    margin-bottom: 40px;
+}
+
+.profile-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Bahagian Teks Biodata */
+.profile-bio {
+    width: 100%;
+    max-width: 750px;
+}
+
+.profile-bio p {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    text-align: justify; /* Teks tersusun rata kiri dan kanan */
+    color: #111;
+}
+
+/* Responsif untuk paparan telefon pintar */
+@media (max-width: 600px) {
+    .member-title {
+        font-size: 2.8rem;
+    }
+    
+    .profile-img-wrapper {
+        max-width: 280px;
+        border-radius: 35px;
+    }
+    
+    .profile-bio p {
+        font-size: 1.1rem;
+    }
+
+/* CSS Document */
+
+}
